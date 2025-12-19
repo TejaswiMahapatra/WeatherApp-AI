@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "weather_rag_agent": "./src/agents/graph.py:graph"
+  },
+  "env": ".env"
+}

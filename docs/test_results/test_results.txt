@@ -1,0 +1,215 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.6, pytest-9.0.2, pluggy-1.6.0 -- /Users/tejaswimahapatra/Desktop/nexgAI/kaggle-capstone-contractguard/weatherappAI/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/tejaswimahapatra/Desktop/nexgAI/kaggle-capstone-contractguard/weatherappAI
+configfile: pyproject.toml
+testpaths: tests
+plugins: mock-3.15.1, anyio-4.12.0, langsmith-0.5.0, asyncio-1.3.0, cov-7.0.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 170 items
+
+tests/integration/test_services.py::TestVectorStoreService::test_ensure_collection_exists PASSED [  0%]
+tests/integration/test_services.py::TestVectorStoreService::test_add_documents PASSED [  1%]
+tests/integration/test_services.py::TestVectorStoreService::test_semantic_search PASSED [  1%]
+tests/integration/test_services.py::TestCacheService::test_session_creation PASSED [  2%]
+tests/integration/test_services.py::TestCacheService::test_conversation_history PASSED [  2%]
+tests/integration/test_services.py::TestCacheService::test_health_check PASSED [  3%]
+tests/integration/test_services.py::TestStorageService::test_upload_file PASSED [  4%]
+tests/integration/test_services.py::TestStorageService::test_list_files PASSED [  4%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_get_rag_test_examples PASSED [  5%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_get_classification_test_examples PASSED [  5%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_keyword_score_full_match PASSED [  6%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_keyword_score_partial_match PASSED [  7%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_keyword_score_no_match PASSED [  7%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_keyword_score_empty_response PASSED [  8%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_response_quality_good_response PASSED [  8%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_response_quality_short_response PASSED [  9%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_response_quality_error_response PASSED [ 10%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_calculate_response_quality_empty PASSED [ 10%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_run_rag_reranking_ab_test PASSED [ 11%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_run_classification_ab_test PASSED [ 11%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_run_chunk_size_ab_test PASSED [ 12%]
+tests/unit/test_ab_testing.py::TestABTestingFramework::test_format_result PASSED [ 12%]
+tests/unit/test_ab_testing.py::TestABTestResult::test_ab_test_result_creation PASSED [ 13%]
+tests/unit/test_ab_testing.py::TestTestExample::test_test_example_creation PASSED [ 14%]
+tests/unit/test_agent_nodes.py::TestRouterNode::test_router_classifies_weather_query PASSED [ 14%]
+tests/unit/test_agent_nodes.py::TestRouterNode::test_router_classifies_document_query PASSED [ 15%]
+tests/unit/test_agent_nodes.py::TestRouterNode::test_router_classifies_general_query PASSED [ 15%]
+tests/unit/test_agent_nodes.py::TestRouterNode::test_router_defaults_to_general PASSED [ 16%]
+tests/unit/test_agent_nodes.py::TestWeatherNode::test_weather_node_extracts_city PASSED [ 17%]
+tests/unit/test_agent_nodes.py::TestWeatherNode::test_weather_node_default_city PASSED [ 17%]
+tests/unit/test_agent_nodes.py::TestRAGNode::test_rag_node_searches_documents PASSED [ 18%]
+tests/unit/test_agent_nodes.py::TestRAGNode::test_rag_node_lists_documents PASSED [ 18%]
+tests/unit/test_agent_nodes.py::TestGeneralNode::test_general_node_returns_empty_results PASSED [ 19%]
+tests/unit/test_agent_nodes.py::TestResponseNode::test_response_node_weather PASSED [ 20%]
+tests/unit/test_agent_nodes.py::TestResponseNode::test_response_node_document PASSED [ 20%]
+tests/unit/test_agent_nodes.py::TestRouteByQueryType::test_route_weather PASSED [ 21%]
+tests/unit/test_agent_nodes.py::TestRouteByQueryType::test_route_document PASSED [ 21%]
+tests/unit/test_agent_nodes.py::TestRouteByQueryType::test_route_general PASSED [ 22%]
+tests/unit/test_agent_nodes.py::TestRouteByQueryType::test_route_default PASSED [ 22%]
+tests/unit/test_agent_nodes.py::TestRouteByQueryType::test_route_missing_type PASSED [ 23%]
+tests/unit/test_agent_nodes.py::TestGetLLM::test_get_llm_creates_instance PASSED [ 24%]
+tests/unit/test_agent_nodes.py::TestGetLLM::test_get_llm_uses_cache PASSED [ 24%]
+tests/unit/test_agent_nodes.py::TestGetLLM::test_get_llm_with_tools PASSED [ 25%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_get_comparison_cities PASSED [ 25%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_india_major_cities_list PASSED [ 26%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_extract_city_from_query_weather_in_pattern PASSED [ 27%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_extract_city_from_query_at_pattern PASSED [ 27%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_extract_city_from_query_for_pattern PASSED [ 28%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_extract_city_from_query_city_weather_pattern PASSED [ 28%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_extract_city_from_query_known_city PASSED [ 29%]
+tests/unit/test_agent_nodes.py::TestHelperFunctions::test_extract_city_from_query_no_match PASSED [ 30%]
+tests/unit/test_agent_nodes.py::TestWeatherNodeAdvanced::test_weather_node_with_precomputed_city PASSED [ 30%]
+tests/unit/test_agent_nodes.py::TestWeatherNodeAdvanced::test_weather_node_comparison_coldest PASSED [ 31%]
+tests/unit/test_agent_nodes.py::TestWeatherNodeAdvanced::test_weather_node_comparison_hottest PASSED [ 31%]
+tests/unit/test_agent_nodes.py::TestWeatherNodeAdvanced::test_weather_node_defaults_to_london PASSED [ 32%]
+tests/unit/test_agent_nodes.py::TestResponseNodeAdvanced::test_response_node_general_with_context PASSED [ 32%]
+tests/unit/test_agent_nodes.py::TestResponseNodeAdvanced::test_response_node_weather_comparison PASSED [ 33%]
+tests/unit/test_cache_service.py::TestCacheService::test_initialization PASSED [ 34%]
+tests/unit/test_cache_service.py::TestCacheService::test_singleton_pattern PASSED [ 34%]
+tests/unit/test_cache_service.py::TestCacheService::test_get_returns_parsed_json PASSED [ 35%]
+tests/unit/test_cache_service.py::TestCacheService::test_get_returns_string_on_json_error PASSED [ 35%]
+tests/unit/test_cache_service.py::TestCacheService::test_get_returns_none_for_missing_key PASSED [ 36%]
+tests/unit/test_cache_service.py::TestCacheService::test_set_with_dict_value PASSED [ 37%]
+tests/unit/test_cache_service.py::TestCacheService::test_set_with_custom_ttl PASSED [ 37%]
+tests/unit/test_cache_service.py::TestCacheService::test_delete PASSED   [ 38%]
+tests/unit/test_cache_service.py::TestCacheService::test_exists PASSED   [ 38%]
+tests/unit/test_cache_service.py::TestCacheService::test_create_session PASSED [ 39%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_initialization PASSED [ 40%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_generate_document_id PASSED [ 40%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_generate_document_id_same_content_same_id PASSED [ 41%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_generate_document_id_different_content_different_id PASSED [ 41%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_extract_text_from_pdf PASSED [ 42%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_extract_text_from_pdf_skips_empty_pages PASSED [ 42%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_chunk_document PASSED [ 43%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_process_and_index_already_indexed PASSED [ 44%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_process_and_index_success PASSED [ 44%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_process_and_index_empty_pdf PASSED [ 45%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_process_from_path_file_not_found PASSED [ 45%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_process_from_path_not_pdf PASSED [ 46%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_get_document_info PASSED [ 47%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_list_indexed_documents PASSED [ 47%]
+tests/unit/test_document_processor.py::TestDocumentProcessor::test_get_stats PASSED [ 48%]
+tests/unit/test_embedding_service.py::TestEmbeddingService::test_initialization PASSED [ 48%]
+tests/unit/test_embedding_service.py::TestEmbeddingService::test_singleton_pattern PASSED [ 49%]
+tests/unit/test_embedding_service.py::TestEmbeddingService::test_embeddings_property PASSED [ 50%]
+tests/unit/test_embedding_service.py::TestEmbeddingService::test_embed_query PASSED [ 50%]
+tests/unit/test_embedding_service.py::TestEmbeddingService::test_embed_documents PASSED [ 51%]
+tests/unit/test_embedding_service.py::TestEmbeddingService::test_dimension_property PASSED [ 51%]
+tests/unit/test_evaluator.py::TestSetupLangsmithTracing::test_setup_sets_environment_variables PASSED [ 52%]
+tests/unit/test_evaluator.py::TestSetupLangsmithTracing::test_setup_handles_none_api_key PASSED [ 52%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_initialization PASSED [ 53%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_get_default_test_examples PASSED [ 54%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_get_default_examples_structure PASSED [ 54%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_relevance_with_good_response PASSED [ 55%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_relevance_with_short_response PASSED [ 55%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_relevance_with_empty_output PASSED [ 56%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_correctness_full_match PASSED [ 57%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_correctness_partial_match PASSED [ 57%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_correctness_no_match PASSED [ 58%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_evaluate_correctness_empty_expected PASSED [ 58%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_create_dataset PASSED [ 59%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_create_dataset_without_description PASSED [ 60%]
+tests/unit/test_evaluator.py::TestLangSmithEvaluator::test_run_agent_for_evaluation PASSED [ 60%]
+tests/unit/test_evaluator.py::TestRunEvaluationFunction::test_run_evaluation_creates_evaluator PASSED [ 61%]
+tests/unit/test_evaluator.py::TestRunEvaluationFunction::test_run_evaluation_without_dataset_name PASSED [ 61%]
+tests/unit/test_graph.py::TestCreateAgentGraph::test_create_agent_graph_returns_compiled_graph PASSED [ 62%]
+tests/unit/test_graph.py::TestCreateAgentGraph::test_graph_has_required_nodes PASSED [ 62%]
+tests/unit/test_graph.py::TestCreateAgentGraph::test_graph_creation_uses_all_nodes PASSED [ 63%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_initialization_with_defaults PASSED [ 64%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_initialization_with_custom_ids PASSED [ 64%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_initialization_without_memory PASSED [ 65%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_initialization_memory_failure PASSED [ 65%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_query_basic PASSED [ 66%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_query_updates_conversation_buffer PASSED [ 67%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_query_with_memory PASSED [ 67%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_query_handles_missing_response PASSED [ 68%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_get_conversation_history PASSED [ 68%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_get_memories_with_memory_enabled PASSED [ 69%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_get_memories_without_memory PASSED [ 70%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_search_memories PASSED [ 70%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_clear_memories PASSED [ 71%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_reset PASSED   [ 71%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_reset_all PASSED [ 72%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_query_memory_retrieval_failure PASSED [ 72%]
+tests/unit/test_graph.py::TestWeatherRAGAgent::test_agent_query_memory_storage_failure PASSED [ 73%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_initialization_default_max PASSED [ 74%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_initialization_custom_max PASSED [ 74%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_add_message PASSED [ 75%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_add_multiple_messages PASSED [ 75%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_add_message_trims_when_exceeds_max PASSED [ 76%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_get_messages_returns_copy PASSED [ 77%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_get_context_string_empty PASSED [ 77%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_get_context_string_with_messages PASSED [ 78%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_get_context_string_last_n PASSED [ 78%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_clear PASSED [ 79%]
+tests/unit/test_memory_service.py::TestConversationBuffer::test_len PASSED [ 80%]
+tests/unit/test_memory_service.py::TestMemoryService::test_should_skip_memory_greeting PASSED [ 80%]
+tests/unit/test_memory_service.py::TestMemoryService::test_should_skip_memory_farewell PASSED [ 81%]
+tests/unit/test_memory_service.py::TestMemoryService::test_should_skip_memory_help PASSED [ 81%]
+tests/unit/test_memory_service.py::TestMemoryService::test_should_not_skip_memory_normal_query PASSED [ 82%]
+tests/unit/test_memory_service.py::TestMemoryService::test_add_memory PASSED [ 82%]
+tests/unit/test_memory_service.py::TestMemoryService::test_search_memories PASSED [ 83%]
+tests/unit/test_memory_service.py::TestMemoryService::test_search_memories_list_result PASSED [ 84%]
+tests/unit/test_memory_service.py::TestMemoryService::test_get_all_memories PASSED [ 84%]
+tests/unit/test_memory_service.py::TestMemoryService::test_get_memory PASSED [ 85%]
+tests/unit/test_memory_service.py::TestMemoryService::test_delete_memory PASSED [ 85%]
+tests/unit/test_memory_service.py::TestMemoryService::test_delete_all_memories PASSED [ 86%]
+tests/unit/test_memory_service.py::TestMemoryService::test_format_memories_for_context_skip_simple PASSED [ 87%]
+tests/unit/test_memory_service.py::TestMemoryService::test_format_memories_for_context_no_user PASSED [ 87%]
+tests/unit/test_memory_service.py::TestMemoryService::test_format_memories_for_context_no_memories PASSED [ 88%]
+tests/unit/test_memory_service.py::TestMemoryService::test_format_memories_for_context_with_memories PASSED [ 88%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_search_documents_schema PASSED [ 89%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_list_documents_schema PASSED [ 90%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_search_documents_no_results PASSED [ 90%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_search_documents_with_results PASSED [ 91%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_list_documents_empty PASSED [ 91%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_list_documents_with_files PASSED [ 92%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_rerank_with_llm PASSED    [ 92%]
+tests/unit/test_rag_tool.py::TestRAGTool::test_search_documents_description PASSED [ 93%]
+tests/unit/test_rag_tool.py::TestRAGToolIntegration::test_semantic_search_called_with_embedding PASSED [ 94%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_build_location_query_city_only PASSED [ 94%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_build_location_query_with_country PASSED [ 95%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_format_weather_response_metric PASSED [ 95%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_format_weather_response_imperial PASSED [ 96%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_get_weather_success PASSED [ 97%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_get_weather_city_not_found PASSED [ 97%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_get_weather_api_auth_error PASSED [ 98%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_get_weather_timeout PASSED [ 98%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_get_weather_with_country_code PASSED [ 99%]
+tests/unit/test_weather_tool.py::TestWeatherTool::test_weather_tool_description PASSED [100%]
+
+=============================== warnings summary ===============================
+src/evaluation/ab_testing.py:37
+  /Users/tejaswimahapatra/Desktop/nexgAI/kaggle-capstone-contractguard/weatherappAI/src/evaluation/ab_testing.py:37: PytestCollectionWarning: cannot collect test class 'TestExample' because it has a __init__ constructor (from: tests/unit/test_ab_testing.py)
+    @dataclass
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.11.6-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/__init__.py                          1      0   100%
+src/agents/__init__.py                   3      0   100%
+src/agents/graph.py                     82      2    98%   232, 238
+src/agents/nodes.py                    152     35    77%   116, 118, 187-188, 212, 259-301, 324, 331-350
+src/agents/state.py                     13      0   100%
+src/agents/strategies.py               152     31    80%   164-165, 179-182, 209-222, 226-234, 296-298, 367, 370-372
+src/config.py                           36      1    97%   65
+src/evaluation/__init__.py               2      0   100%
+src/evaluation/ab_testing.py           203     44    78%   210, 279-280, 353-354, 428-429, 483-500, 509-525, 530-551
+src/evaluation/evaluator.py             57     12    79%   207-230, 252-254
+src/services/__init__.py                 7      0   100%
+src/services/cache_service.py          122     45    63%   115-116, 128-133, 144-145, 192-193, 212-214, 225-226, 236-237, 258-259, 275-276, 327-358
+src/services/document_processor.py     111     32    71%   213-216, 249-252, 283-310, 320-339
+src/services/embedding_service.py       25      0   100%
+src/services/memory_service.py          71      0   100%
+src/services/storage_service.py         45     14    69%   41, 80-85, 101, 136-137, 148-152
+src/services/vector_store.py            68     22    68%   69, 120, 151-175, 186-199, 208-217, 225-226
+src/tools/__init__.py                    3      0   100%
+src/tools/rag_tool.py                   85     16    81%   58-60, 100-105, 157, 169-170, 182-183, 212-213, 222, 227
+src/tools/weather_tool.py               47      5    89%   80-83, 129
+------------------------------------------------------------------
+TOTAL                                 1285    259    80%
+======================== 170 passed, 1 warning in 9.03s ========================
